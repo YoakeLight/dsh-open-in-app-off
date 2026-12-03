@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="禁用打开">
+  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 24 L24 12" stroke="#6b7280"/>
+    <path d="M17 12 H24 V19" stroke="#6b7280"/>
+    <path d="M10 10 L26 26" stroke="#e5534b"/>
+  </g>
+</svg>
