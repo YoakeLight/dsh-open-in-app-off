@@ -1,6 +1,6 @@
 {
   "name": "dsh-open-in-app-off",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "打开入口禁用插件：禁用「在应用中打开」，移除其全部界面入口。",
   "author": "YoakeLight",
@@ -13,6 +13,6 @@
     "LICENSE",
     "icon.svg"
   ],
-  "engines": { "dsh": ">=0.2.2-rc.5" },
+  "engines": { "dsh": ">=0.3.0-rc.3" },
   "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
 }
